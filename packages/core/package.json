@@ -47,7 +47,7 @@
     "lint-staged": "^15.3.0",
     "prettier": "^3.4.2",
     "tsx": "^4.19.2",
-    "turbo": "^1.12.4",
+    "turbo": "^2.9.14",
     "typescript": "^5.3.3"
   },
   "packageManager": "pnpm@9.15.3",
@@ -58,7 +58,7 @@
     "@openai/agents": "^0.0.7",
     "@solana/spl-token": "^0.4.13",
     "@solana/web3.js": "^1.98.2",
-    "ai": "^4.1.5",
+    "ai": "^5.0.52",
     "bs58": "^6.0.0",
     "rpc-websockets": "^10.0.0",
     "tweetnacl": "^1.0.3",
